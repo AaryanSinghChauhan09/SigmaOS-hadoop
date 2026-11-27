@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-hadoop"
+version = "0.1.0"
+category = "data-science"
+description = "Apache Hadoop cluster and HDFS management for SigmaOS"
