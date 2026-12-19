@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hadoop-maintenance
-description: Maintain SigmaOS-hadoop (system): Apache Hadoop cluster and HDFS management for SigmaOS
+description: "Maintain SigmaOS-hadoop (system): Apache Hadoop cluster and HDFS management for SigmaOS"
 ---
 
 # SigmaOS-hadoop Maintenance & Parity Skill
